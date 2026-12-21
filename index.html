@@ -393,7 +393,6 @@ a.c-card.ig{background:linear-gradient(100deg,var(--panel),#2a0b0e)}
       <button class="chip" data-f="coverup">Cover up</button>
     </div>
     <div class="gallery" id="gallery"></div>
-    <p class="note">✏️ Los recuadros que dicen "Tu foto aquí" esperan fotos reales. Para cargarlas, completá la lista <code>GALERIA</code> al final del archivo con la ruta de cada imagen o video.</p>
   </div>
 </section>
 
@@ -420,14 +419,14 @@ a.c-card.ig{background:linear-gradient(100deg,var(--panel),#2a0b0e)}
         <li><div><strong>Señá y reservá</strong>Con la seña se confirma tu fecha y arrancamos con el diseño.</div></li>
       </ol>
       <div class="contact-list">
-        <div class="c-card"><span class="ci">📍</span><div><small>Ubicación</small><strong>Zona Norte · Villa de Mayo</strong></div></div>
+        <div class="c-card"><span class="ci">📍</span><div><small>Ubicación</small><strong>Av. Pres. Perón 944, Villa de Mayo</strong></div></div>
         <a class="c-card ig" href="https://www.instagram.com/apologia_tatto0" target="_blank" rel="noopener"><span class="ci">📷</span><div><small>Instagram</small><strong>@apologia_tatto0</strong></div><i class="go">→</i></a>
         <a class="c-card wa" href="#form"><span class="ci">💬</span><div><small>WhatsApp</small><strong>Pedí tu turno desde el formulario</strong></div><i class="go">→</i></a>
       </div>
       <div class="map-box">
         <span class="tape a"></span>
-        <iframe title="Mapa de Apología Tattoo en Villa de Mayo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Villa+de+Mayo,+Buenos+Aires,+Argentina&z=14&output=embed"></iframe>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Villa+de+Mayo,+Buenos+Aires,+Argentina" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+        <iframe title="Mapa de Apología Tattoo: Av. Pres. Perón 944, Villa de Mayo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Pres.+Juan+Domingo+Per%C3%B3n+944,+Villa+de+Mayo,+B1614,+Buenos+Aires,+Argentina&z=16&output=embed"></iframe>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Juan+Domingo+Per%C3%B3n+944,+Villa+de+Mayo,+B1614,+Buenos+Aires,+Argentina" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
       </div>
     </div>
 
@@ -503,11 +502,19 @@ const GALERIA = [
   { cat:"lettering",titulo:"Lettering caligráfico en antebrazo", src:"fotos/lettering/lettering-antebrazo.jpg" },
   { cat:"lettering",titulo:"Lettering caligráfico (video)",       src:"fotos/lettering/lettering-video.jpg", video:"fotos/lettering/lettering-video.mp4" },
   { cat:"fineline", titulo:"Escena familiar en línea fina", src:"fotos/fineline/escena-familiar.jpg" },
-  { cat:"piercing", titulo:"Piercing oreja",           src:"" , alto:240 },
+  { cat:"piercing", titulo:"Piercing en la ceja", src:"fotos/piercing/ceja.jpg" },
+  { cat:"piercing", titulo:"Doble aro en la nariz", src:"fotos/piercing/nariz-doble-aro.jpg" },
+  { cat:"piercing", titulo:"Piercing tragus", src:"fotos/piercing/tragus.jpg" },
+  { cat:"piercing", titulo:"Industrial multicolor", src:"fotos/piercing/industrial.jpg" },
+  { cat:"piercing", titulo:"Microdermal con cristal", src:"fotos/piercing/microdermal-cristal.jpg" },
+  { cat:"piercing", titulo:"Microdermal en el pómulo", src:"fotos/piercing/microdermal-cara.jpg" },
+  { cat:"piercing", titulo:"Nostril con piedra roja", src:"fotos/piercing/nostril-rojo.jpg" },
+  { cat:"piercing", titulo:"Aro en la nariz", src:"fotos/piercing/aro-nariz.jpg" },
+  { cat:"piercing", titulo:"Microdermal en la mejilla", src:"fotos/piercing/microdermal-mejilla.jpg" },
+  { cat:"piercing", titulo:"Piercing en el lóbulo", src:"fotos/piercing/lobulo.jpg" },
   { cat:"color",    titulo:"KPG! estilo cómic",         src:"fotos/color/kpg-comic.jpg" },
   { cat:"fineline", titulo:"Frase en clavícula",        src:"fotos/fineline/frase-clavicula.jpg" },
   { cat:"fineline", titulo:"Frase en clavícula (video)", src:"fotos/fineline/frase-clavicula-video.jpg", video:"fotos/fineline/frase-clavicula-video.mp4" },
-  { cat:"piercing", titulo:"Piercing nariz",           src:"" , alto:260 },
   { cat:"blackwork",titulo:"Vegvísir con alas",src:"fotos/blackwork/vegvisir-alas.jpg" },
   { cat:"blackwork",titulo:"Blackwork en muslo",src:"fotos/blackwork/muslo-blackwork.jpg" },
   { cat:"blackwork",titulo:"Tribal en torso",src:"fotos/blackwork/tribal-torso.jpg" },
@@ -544,10 +551,10 @@ const GALERIA = [
 // Equipo. Reemplazá los textos de "bio" y "estilos" con los datos reales de cada uno.
 const IG="https://www.instagram.com/apologia_tatto0";
 const TATUADORES = [
-  { nombre:"Juane", rol:"Tatuador", foto:"fotos/tatuadores/juane.jpg", estilos:["Tatuajes","Piercings"], bio:"Tatuador de Apología Tattoo. También realiza piercings.", ig:IG },
-  { nombre:"Juan",  rol:"Tatuador", foto:"fotos/tatuadores/juan.jpg",  estilos:["Tatuajes"],              bio:"Tatuador de Apología Tattoo.", ig:IG },
-  { nombre:"Facu",  rol:"Tatuador", foto:"fotos/tatuadores/facu.jpg",  estilos:["Tatuajes","Piercings"], bio:"Tatuador de Apología Tattoo. También realiza piercings.", ig:IG },
-  { nombre:"Manu",  rol:"Tatuador", foto:"fotos/tatuadores/manu.jpg",  estilos:["Tatuajes","Piercings"], bio:"Tatuador de Apología Tattoo. También realiza piercings.", ig:IG }
+  { nombre:"Juane", rol:"Tatuador", foto:"fotos/tatuadores/juane.jpg", estilos:["Tattoo flash","Realismo","Línea fina","Anime","Cover up","Black & grey","Oriental","Religioso","Piercings"], bio:"Se especializa en tattoo flash y domina todos los estilos del estudio: realismo, línea fina, anime, cover up, black and grey, oriental y religioso. También realiza piercings.", ig:IG },
+  { nombre:"Juan",  rol:"Tatuador", foto:"fotos/tatuadores/juan.jpg",  estilos:["Realismo","Línea fina","Anime"], bio:"Se destaca en realismo, línea fina y anime.", ig:IG },
+  { nombre:"Facu",  rol:"Tatuador", foto:"fotos/tatuadores/facu.jpg",  estilos:["Cover up","Black & grey","Oriental","Religioso","Piercings"], bio:"Se destaca en cover ups, black and grey, tatuajes orientales y religiosos. También realiza piercings.", ig:IG },
+  { nombre:"Manu",  rol:"Tatuador", foto:"fotos/tatuadores/manu.jpg",  estilos:["Blackwork","Geometría","Mandala","Fine line","Piercings"], bio:"Se destaca en blackwork, geometría, mandalas y fine line. También realiza piercings.", ig:IG }
 ];
 /* ============================================================ */
 
